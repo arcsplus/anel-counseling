@@ -379,14 +379,14 @@ footer{text-align:center;margin-top:46px;font-family:var(--serif-en);font-size:1
           </div>
         </div>
 
-        <div class="field" data-req data-group="style">
+        <div class="field" data-req data-group="stay">
           <span class="label">施術中の過ごし方 <span class="badge req">必須</span></span>
           <p class="hint">ご希望に合わせて、お声がけの量を調整いたします</p>
-          <div class="chips block" data-name="style">
-            <div class="chip"><input type="radio" name="style" id="s1" value="静かに休みたい"><label for="s1">静かに休みたい</label></div>
-            <div class="chip"><input type="radio" name="style" id="s2" value="説明をしっかり聞きたい"><label for="s2">説明をしっかり聞きたい</label></div>
-            <div class="chip"><input type="radio" name="style" id="s3" value="会話を楽しみたい"><label for="s3">会話を楽しみたい</label></div>
-            <div class="chip"><input type="radio" name="style" id="s4" value="おまかせ"><label for="s4">おまかせ</label></div>
+          <div class="chips block" data-name="stay">
+            <div class="chip"><input type="radio" name="stay" id="s1" value="静かに休みたい"><label for="s1">静かに休みたい</label></div>
+            <div class="chip"><input type="radio" name="stay" id="s2" value="説明をしっかり聞きたい"><label for="s2">説明をしっかり聞きたい</label></div>
+            <div class="chip"><input type="radio" name="stay" id="s3" value="会話を楽しみたい"><label for="s3">会話を楽しみたい</label></div>
+            <div class="chip"><input type="radio" name="stay" id="s4" value="おまかせ"><label for="s4">おまかせ</label></div>
           </div>
           <p class="err">いずれか1つお選びください</p>
         </div>
@@ -722,7 +722,7 @@ window.ANEL_CONFIG = {
         ['ご職業',job]]},
       {t:'今回のご予約内容', step:1, rows:[
         ['ご利用クーポン',coupon],['脱毛｜気になる箇所',hair],['痩身｜気になる箇所',slim],['フェイシャル｜お悩み',facial],
-        ['施術中の過ごし方',one('style')],
+        ['施術中の過ごし方',one('stay')],
         ['力加減',one('pressure')],['ご要望',val('request')]]},
       {t:'健康状態・お肌の状態', step:2, rows:[
         ['本日の体調',cond],['アレルギー',allergy],['服用中のお薬',med],['ステロイド等',ster],
