@@ -330,74 +330,78 @@ footer{text-align:center;margin-top:46px;font-family:var(--serif-en);font-size:1
           <div class="reveal" id="hairBox">
             <div class="sub-box">
               <span class="label">脱毛の方｜特に気になる箇所 <span class="badge opt">複数選択可</span></span>
-            <div class="chips" data-name="hairArea">
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr1" value="全身"><label for="hr1">全身</label></div>
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr2" value="顔"><label for="hr2">顔</label></div>
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr3" value="両腕"><label for="hr3">両腕</label></div>
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr4" value="両足"><label for="hr4">両足</label></div>
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr5" value="襟足"><label for="hr5">襟足</label></div>
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr6" value="背中"><label for="hr6">背中</label></div>
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr7" value="デリケート"><label for="hr7">デリケート</label></div>
-              <div class="chip"><input type="checkbox" name="hairArea" id="hr8" value="お尻"><label for="hr8">お尻</label></div>
-            </div>
+              <div class="chips" data-name="hairArea">
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr1" value="全身"><label for="hr1">全身</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr2" value="顔"><label for="hr2">顔</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr3" value="わき"><label for="hr3">わき</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr4" value="両腕"><label for="hr4">両腕</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr5" value="両脚"><label for="hr5">両脚</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr6" value="襟足"><label for="hr6">襟足</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr7" value="背中"><label for="hr7">背中</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr8" value="デリケート"><label for="hr8">デリケート</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr9" value="お尻"><label for="hr9">お尻</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr10" value="お腹周り"><label for="hr10">お腹周り</label></div>
+                <div class="chip"><input type="checkbox" name="hairArea" id="hr11" value="乳輪周り"><label for="hr11">乳輪周り</label></div>
+              </div>
               <input type="text" name="hairOther" placeholder="その他の箇所（自由記入）" style="margin-top:12px">
+              <div style="margin-top:20px"><span class="label">脱毛のご経験 <span class="badge opt">複数選択可</span></span></div>
+              <div class="chips" data-name="hairExp">
+                <div class="chip"><input type="checkbox" name="hairExp" id="hx1" value="エステ脱毛" data-toggle="hairExpBox"><label for="hx1">エステ脱毛</label></div>
+                <div class="chip"><input type="checkbox" name="hairExp" id="hx2" value="医療脱毛" data-toggle="hairExpBox"><label for="hx2">医療脱毛</label></div>
+                <div class="chip"><input type="checkbox" name="hairExp" id="hx3" value="経験なし" data-exclusive><label for="hx3">経験なし</label></div>
+              </div>
+              <div class="reveal" id="hairExpBox"><input type="text" name="hairExpArea" placeholder="脱毛経験のある箇所（例：わき、両脚）"></div>
             </div>
           </div>
 
           <div class="reveal" id="slimBox">
             <div class="sub-box">
               <span class="label">痩身の方｜気になる箇所 <span class="badge opt">複数選択可</span></span>
-            <div class="chips" data-name="slimArea">
-              <div class="chip"><input type="checkbox" name="slimArea" id="sl1" value="とにかく痩せたい"><label for="sl1">とにかく痩せたい</label></div>
-              <div class="chip"><input type="checkbox" name="slimArea" id="sl2" value="お腹回り"><label for="sl2">お腹回り</label></div>
-              <div class="chip"><input type="checkbox" name="slimArea" id="sl3" value="脚痩せ"><label for="sl3">脚痩せ</label></div>
-              <div class="chip"><input type="checkbox" name="slimArea" id="sl4" value="二の腕"><label for="sl4">二の腕</label></div>
-              <div class="chip"><input type="checkbox" name="slimArea" id="sl5" value="背中のお肉"><label for="sl5">背中のお肉</label></div>
-              <div class="chip"><input type="checkbox" name="slimArea" id="sl6" value="全身"><label for="sl6">全身</label></div>
-            </div>
+              <div class="chips" data-name="slimArea">
+                <div class="chip"><input type="checkbox" name="slimArea" id="sl1" value="とにかく痩せたい"><label for="sl1">とにかく痩せたい</label></div>
+                <div class="chip"><input type="checkbox" name="slimArea" id="sl2" value="お腹周り"><label for="sl2">お腹周り</label></div>
+                <div class="chip"><input type="checkbox" name="slimArea" id="sl3" value="脚痩せ"><label for="sl3">脚痩せ</label></div>
+                <div class="chip"><input type="checkbox" name="slimArea" id="sl4" value="二の腕"><label for="sl4">二の腕</label></div>
+                <div class="chip"><input type="checkbox" name="slimArea" id="sl5" value="背中のお肉"><label for="sl5">背中のお肉</label></div>
+              </div>
               <input type="text" name="slimOther" placeholder="その他の箇所（自由記入）" style="margin-top:12px">
+              <div style="margin-top:20px"><span class="label">エステや美容クリニックで痩身に通われたご経験 <span class="badge opt">複数選択可</span></span></div>
+              <div class="chips" data-name="slimExp">
+                <div class="chip"><input type="checkbox" name="slimExp" id="sx1" value="エステの痩身"><label for="sx1">エステの痩身</label></div>
+                <div class="chip"><input type="checkbox" name="slimExp" id="sx2" value="医療での痩身"><label for="sx2">医療での痩身</label></div>
+                <div class="chip"><input type="checkbox" name="slimExp" id="sx3" value="経験なし" data-exclusive><label for="sx3">経験なし</label></div>
+              </div>
             </div>
           </div>
 
           <div class="reveal" id="facialBox">
             <div class="sub-box">
               <span class="label">フェイシャルの方｜お悩み <span class="badge opt">複数選択可</span></span>
-            <div class="chips" data-name="facialArea">
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc1" value="ニキビ・ニキビ跡"><label for="fc1">ニキビ・ニキビ跡</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc2" value="毛穴開き"><label for="fc2">毛穴開き</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc3" value="小顔・フェイスライン"><label for="fc3">小顔・フェイスライン</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc4" value="たるみ・むくみ"><label for="fc4">たるみ・むくみ</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc5" value="しみ"><label for="fc5">しみ</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc6" value="しわ"><label for="fc6">しわ</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc7" value="敏感肌を改善したい"><label for="fc7">敏感肌を改善したい</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc8" value="乾燥肌"><label for="fc8">乾燥肌</label></div>
-              <div class="chip"><input type="checkbox" name="facialArea" id="fc9" value="赤ら顔"><label for="fc9">赤ら顔</label></div>
-            </div>
+              <div class="chips" data-name="facialArea">
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc1" value="ニキビ・ニキビ跡"><label for="fc1">ニキビ・ニキビ跡</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc2" value="毛穴開き"><label for="fc2">毛穴開き</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc3" value="小顔・フェイスライン"><label for="fc3">小顔・フェイスライン</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc4" value="たるみ・むくみ"><label for="fc4">たるみ・むくみ</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc5" value="リフトアップ"><label for="fc5">リフトアップ</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc6" value="しみ"><label for="fc6">しみ</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc7" value="しわ"><label for="fc7">しわ</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc8" value="敏感肌を改善したい"><label for="fc8">敏感肌を改善したい</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc9" value="乾燥肌"><label for="fc9">乾燥肌</label></div>
+                <div class="chip"><input type="checkbox" name="facialArea" id="fc10" value="赤ら顔"><label for="fc10">赤ら顔</label></div>
+              </div>
               <input type="text" name="facialOther" placeholder="その他のお悩み（自由記入）" style="margin-top:12px">
               <p class="hint" style="margin:8px 0 0">※その他お悩みがございましたら、なんでもご相談ください♪</p>
+              <div style="margin-top:20px"><span class="label">過去にご経験のある施術 <span class="badge opt">複数選択可</span></span></div>
+              <div class="chips" data-name="facialExp">
+                <div class="chip"><input type="checkbox" name="facialExp" id="fx1" value="ハーブピーリング"><label for="fx1">ハーブピーリング</label></div>
+                <div class="chip"><input type="checkbox" name="facialExp" id="fx2" value="ケミカルピーリング"><label for="fx2">ケミカルピーリング</label></div>
+                <div class="chip"><input type="checkbox" name="facialExp" id="fx3" value="フォトフェイシャル"><label for="fx3">フォトフェイシャル</label></div>
+                <div class="chip"><input type="checkbox" name="facialExp" id="fx4" value="エステのリフトアップ系"><label for="fx4">エステのリフトアップ系</label></div>
+                <div class="chip"><input type="checkbox" name="facialExp" id="fx5" value="医療での施術"><label for="fx5">医療での施術</label></div>
+                <div class="chip"><input type="checkbox" name="facialExp" id="fx6" value="その他" data-toggle="facialExpBox"><label for="fx6">その他</label></div>
+              </div>
+              <div class="reveal" id="facialExpBox"><input type="text" name="facialExpOther" placeholder="その他の施術（自由記入）"></div>
             </div>
-          </div>
-        </div>
-
-        <div class="field" data-req data-group="stay">
-          <span class="label">施術中の過ごし方 <span class="badge req">必須</span></span>
-          <p class="hint">ご希望に合わせて、お声がけの量を調整いたします</p>
-          <div class="chips block" data-name="stay">
-            <div class="chip"><input type="radio" name="stay" id="s1" value="静かに休みたい"><label for="s1">静かに休みたい</label></div>
-            <div class="chip"><input type="radio" name="stay" id="s2" value="説明をしっかり聞きたい"><label for="s2">説明をしっかり聞きたい</label></div>
-            <div class="chip"><input type="radio" name="stay" id="s3" value="会話を楽しみたい"><label for="s3">会話を楽しみたい</label></div>
-            <div class="chip"><input type="radio" name="stay" id="s4" value="おまかせ"><label for="s4">おまかせ</label></div>
-          </div>
-          <p class="err">いずれか1つお選びください</p>
-        </div>
-
-        <div class="field">
-          <span class="label">力加減のお好み <span class="badge opt">任意</span></span>
-          <div class="chips" data-name="pressure">
-            <div class="chip"><input type="radio" name="pressure" id="p1" value="弱め"><label for="p1">弱め</label></div>
-            <div class="chip"><input type="radio" name="pressure" id="p2" value="普通"><label for="p2">普通</label></div>
-            <div class="chip"><input type="radio" name="pressure" id="p3" value="強め"><label for="p3">強め</label></div>
-            <div class="chip"><input type="radio" name="pressure" id="p4" value="当日相談したい"><label for="p4">当日相談したい</label></div>
           </div>
         </div>
 
@@ -419,18 +423,22 @@ footer{text-align:center;margin-top:46px;font-family:var(--serif-en);font-size:1
         <p class="sec-lead">安全に施術をお受けいただくための大切な確認です。お手数ですが、正確にご回答ください。</p>
 
         <div class="field" data-req data-group="condition">
-          <span class="label">本日の体調 <span class="badge req">必須</span></span>
+          <span class="label">本日の体調・お肌の状態 <span class="badge req">必須</span><span class="badge opt">複数選択可</span></span>
           <div class="chips" data-name="condition">
-            <div class="chip"><input type="radio" name="condition" id="h1" value="良好"><label for="h1">良好</label></div>
-            <div class="chip"><input type="radio" name="condition" id="h2" value="普通"><label for="h2">普通</label></div>
-            <div class="chip"><input type="radio" name="condition" id="h3" value="疲労気味"><label for="h3">疲労気味</label></div>
-            <div class="chip"><input type="radio" name="condition" id="h4" value="不調" data-toggle="conditionNote"><label for="h4">不調</label></div>
+            <div class="chip"><input type="checkbox" name="condition" id="h1" value="良好" data-exclusive><label for="h1">良好</label></div>
+            <div class="chip"><input type="checkbox" name="condition" id="h2" value="疲労気味"><label for="h2">疲労気味</label></div>
+            <div class="chip"><input type="checkbox" name="condition" id="h3" value="不調" data-toggle="conditionNote"><label for="h3">不調</label></div>
+            <div class="chip"><input type="checkbox" name="condition" id="h4" value="乾燥気味"><label for="h4">乾燥気味</label></div>
+            <div class="chip"><input type="checkbox" name="condition" id="h5" value="肌が荒れている箇所がある" data-toggle="skinNote"><label for="h5">肌が荒れている箇所がある</label></div>
           </div>
           <div class="reveal" id="conditionNote">
             <div class="notice"><span>❀</span><span>ご無理のないよう、施術内容を調整いたします。差し支えなければ、気になる症状をお聞かせください。</span></div>
             <input type="text" name="conditionText" placeholder="例）寝不足、頭痛、風邪気味 など" style="margin-top:10px">
           </div>
-          <p class="err">いずれか1つお選びください</p>
+          <div class="reveal" id="skinNote">
+            <input type="text" name="skinText" placeholder="荒れている箇所（例：あご、頬）">
+          </div>
+          <p class="err">1つ以上お選びください</p>
         </div>
 
         <div class="field" data-req data-group="allergy">
@@ -452,6 +460,8 @@ footer{text-align:center;margin-top:46px;font-family:var(--serif-en);font-size:1
                 <div class="chip"><input type="checkbox" name="allergyType" id="at6" value="食物"><label for="at6">食物</label></div>
                 <div class="chip"><input type="checkbox" name="allergyType" id="at7" value="アルコール"><label for="at7">アルコール</label></div>
                 <div class="chip"><input type="checkbox" name="allergyType" id="at8" value="ラテックス"><label for="at8">ラテックス</label></div>
+                <div class="chip"><input type="checkbox" name="allergyType" id="at10" value="光アレルギー"><label for="at10">光アレルギー</label></div>
+                <div class="chip"><input type="checkbox" name="allergyType" id="at11" value="太陽アレルギー"><label for="at11">太陽アレルギー</label></div>
                 <div class="chip"><input type="checkbox" name="allergyType" id="at9" value="その他"><label for="at9">その他</label></div>
               </div>
               <textarea name="allergyDetail" placeholder="具体的な成分・症状などがあればご記入ください" style="margin-top:12px;min-height:76px"></textarea>
@@ -608,6 +618,12 @@ window.ANEL_CONFIG = {
     });
   }
   form.addEventListener('change', e=>{
+    const t = e.target;
+    if (t.type === 'checkbox' && t.name && t.checked) {
+      const group = form.querySelectorAll('input[name="'+t.name+'"]');
+      if ('exclusive' in t.dataset) group.forEach(x=>{ if (x!==t) x.checked = false; });
+      else group.forEach(x=>{ if ('exclusive' in x.dataset) x.checked = false; });
+    }
     syncReveals();
     const f = e.target.closest('.field');
     if(f && f.classList.contains('invalid')) validateField(f);
@@ -711,19 +727,21 @@ window.ANEL_CONFIG = {
     const hair = sub(has('脱毛'), 'hairArea', 'hairOther');
     const slim = sub(has('痩身'), 'slimArea', 'slimOther');
     const facial = sub(has('フェイシャル'), 'facialArea', 'facialOther');
+    const hairExp = has('脱毛') ? join(checked('hairExp').join('、'), val('hairExpArea') && !checked('hairExp').includes('経験なし') ? '経験のある箇所：'+val('hairExpArea') : '') : '';
+    const slimExp = has('痩身') ? checked('slimExp').join('、') : '';
+    const facialExp = has('フェイシャル') ? other('facialExp','facialExpOther') : '';
     const allergy = one('allergy')==='あり' ? join('あり：'+(checked('allergyType').join('、')||'種類未選択'), val('allergyDetail')) : one('allergy');
     const med = one('medicine')==='あり' ? join('あり', val('medicineText')) : one('medicine');
     const ster = one('steroid') && one('steroid')!=='使用したことはない' ? join(one('steroid'), val('steroidText')) : one('steroid');
-    const cond = one('condition')==='不調' ? join('不調', val('conditionText')) : one('condition');
+    const cond = checked('condition').map(c=> c==='不調' && val('conditionText') ? '不調（'+val('conditionText')+'）' : (c==='肌が荒れている箇所がある' && val('skinText') ? c+'（'+val('skinText')+'）' : c)).join('、');
 
     const secs = [
       {t:'基本情報', step:0, rows:[
         ['お名前',val('name')],['フリガナ',val('kana')],['性別',one('gender')],['年齢',val('age') ? val('age').replace(/[０-９]/g, d=>String.fromCharCode(d.charCodeAt(0)-0xFEE0))+'歳' : ''],['お電話番号',val('tel')],
         ['ご職業',job]]},
       {t:'今回のご予約内容', step:1, rows:[
-        ['ご利用クーポン',coupon],['脱毛｜気になる箇所',hair],['痩身｜気になる箇所',slim],['フェイシャル｜お悩み',facial],
-        ['施術中の過ごし方',one('stay')],
-        ['力加減',one('pressure')],['ご要望',val('request')]]},
+        ['ご利用クーポン',coupon],['脱毛｜気になる箇所',hair],['脱毛｜ご経験',hairExp],['痩身｜気になる箇所',slim],['痩身｜ご経験',slimExp],
+        ['フェイシャル｜お悩み',facial],['フェイシャル｜経験のある施術',facialExp],['ご要望',val('request')]]},
       {t:'健康状態・お肌の状態', step:2, rows:[
         ['本日の体調',cond],['アレルギー',allergy],['服用中のお薬',med],['ステロイド等',ster],
         ['妊娠・授乳',one('pregnancy')],['その他（お身体・お肌）',val('health')]]}
@@ -767,7 +785,7 @@ window.ANEL_CONFIG = {
   }
 
   // 安全確認：この値以外は「要確認」として目立たせる（Code.gs の SAFE_VALUES と同じ）
-  const SAFE = {'本日の体調':['良好','普通'],'アレルギー':['なし'],'服用中のお薬':['なし'],'ステロイド等':['使用したことはない'],'妊娠・授乳':['該当しない']};
+  const SAFE = {'本日の体調':['良好'],'アレルギー':['なし'],'服用中のお薬':['なし'],'ステロイド等':['使用したことはない'],'妊娠・授乳':['該当しない']};
 
   // LINEのトークに送る回答カード（Flex Message）
   function buildFlex(receipt){
