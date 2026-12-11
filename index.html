@@ -140,11 +140,16 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);background:#fff
 .chip input:focus-visible+label{outline:2px solid var(--gold);outline-offset:2px}
 .chips.block .chip{flex:1 1 calc(50% - 10px)}
 .chips.block .chip label{width:100%;justify-content:flex-start}
+.chips.stack .chip{flex:1 1 100%}
+.chips.stack .chip label{width:100%;justify-content:flex-start;padding-left:14px;padding-right:12px;letter-spacing:0;font-size:13.5px}
 
 .reveal{overflow:hidden;max-height:0;opacity:0;transition:max-height .45s ease,opacity .35s ease,margin .35s}
 .reveal.open{max-height:5000px;opacity:1;margin-top:14px}
 .sub-box{background:var(--ivory);border-radius:14px;padding:16px;border:1px solid var(--line)}
 .sub-box .label{font-size:13px}
+.sub-box .field{padding:0;border-bottom:none;margin-top:22px}
+.sub-box > .field:first-child{margin-top:0}
+.sub-box .field .field{margin-top:0}
 
 .notice{display:flex;gap:10px;background:var(--rose-soft);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--rose-deep);margin-top:12px;line-height:1.8}
 .consent{margin-top:22px;padding:18px;background:var(--ivory);border-radius:14px;border:1px solid var(--line);font-size:12.5px;color:var(--ink-soft)}
@@ -329,7 +334,26 @@ footer{text-align:center;margin-top:46px;font-family:var(--serif-en);font-size:1
 
           <div class="reveal" id="hairBox">
             <div class="sub-box">
-              <span class="label">脱毛の方｜特に気になる箇所 <span class="badge opt">複数選択可</span></span>
+              <div class="field" data-req data-group="hairWorry">
+                <span class="label">脱毛の方｜脱毛のお悩み <span class="badge req">必須</span></span>
+                <div class="chips stack" data-name="hairWorry">
+                  <div class="chip"><input type="radio" name="hairWorry" id="hw1" value="まだ濃く全身しっかり無くしたい"><label for="hw1">まだ濃く全身しっかり無くしたい</label></div>
+                  <div class="chip"><input type="radio" name="hairWorry" id="hw2" value="部分的に気になる"><label for="hw2">部分的に気になる</label></div>
+                  <div class="chip"><input type="radio" name="hairWorry" id="hw3" value="脱毛完了してメンテナンス希望" data-toggle="hairMaintBox"><label for="hw3">脱毛完了してメンテナンス希望</label></div>
+                </div>
+                <p class="err">いずれか1つお選びください</p>
+                <div class="reveal" id="hairMaintBox">
+                  <div class="field" data-req data-group="hairMaintAgree">
+                    <div class="notice"><span>❀</span><span>初回お試し2,980円は、脱毛初心者向けの、お肌に合うかを確認する低レベル照射の体験となります。そのため、メンテナンスをご希望の方には、重複照射のお試し9,800円プランをご案内させていただいております。</span></div>
+                    <div class="chips" data-name="hairMaintAgree" style="margin-top:12px">
+                      <div class="chip"><input type="checkbox" name="hairMaintAgree" id="hma1" value="承諾する"><label for="hma1">上記の内容を承諾する</label></div>
+                    </div>
+                    <p class="err">ご確認のうえ、チェックをお願いいたします</p>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+              <span class="label">特に気になる箇所 <span class="badge opt">複数選択可</span></span>
               <div class="chips" data-name="hairArea">
                 <div class="chip"><input type="checkbox" name="hairArea" id="hr1" value="全身"><label for="hr1">全身</label></div>
                 <div class="chip"><input type="checkbox" name="hairArea" id="hr2" value="顔"><label for="hr2">顔</label></div>
@@ -344,13 +368,33 @@ footer{text-align:center;margin-top:46px;font-family:var(--serif-en);font-size:1
                 <div class="chip"><input type="checkbox" name="hairArea" id="hr11" value="乳輪周り"><label for="hr11">乳輪周り</label></div>
               </div>
               <input type="text" name="hairOther" placeholder="その他の箇所（自由記入）" style="margin-top:12px">
-              <div style="margin-top:20px"><span class="label">脱毛のご経験 <span class="badge opt">複数選択可</span></span></div>
+              </div>
+              <div class="field" data-req data-group="hairType">
+                <span class="label">毛質 <span class="badge req">必須</span></span>
+                <div class="chips" data-name="hairType">
+                  <div class="chip"><input type="radio" name="hairType" id="ht1" value="濃い"><label for="ht1">濃い</label></div>
+                  <div class="chip"><input type="radio" name="hairType" id="ht2" value="普通"><label for="ht2">普通</label></div>
+                  <div class="chip"><input type="radio" name="hairType" id="ht3" value="薄くあまり気にならない"><label for="ht3">薄くあまり気にならない</label></div>
+                </div>
+                <p class="err">いずれか1つお選びください</p>
+              </div>
+              <div class="field">
+              <div><span class="label">脱毛のご経験 <span class="badge opt">複数選択可</span></span></div>
               <div class="chips" data-name="hairExp">
                 <div class="chip"><input type="checkbox" name="hairExp" id="hx1" value="エステ脱毛" data-toggle="hairExpBox"><label for="hx1">エステ脱毛</label></div>
                 <div class="chip"><input type="checkbox" name="hairExp" id="hx2" value="医療脱毛" data-toggle="hairExpBox"><label for="hx2">医療脱毛</label></div>
                 <div class="chip"><input type="checkbox" name="hairExp" id="hx3" value="経験なし" data-exclusive><label for="hx3">経験なし</label></div>
               </div>
               <div class="reveal" id="hairExpBox"><input type="text" name="hairExpArea" placeholder="脱毛経験のある箇所（例：わき、両脚）"></div>
+              </div>
+              <div class="field" data-req data-group="hairPay">
+                <span class="label">ご希望のお支払方法 <span class="badge req">必須</span></span>
+                <div class="chips" data-name="hairPay">
+                  <div class="chip"><input type="radio" name="hairPay" id="hp1" value="都度払い"><label for="hp1">都度払い</label></div>
+                  <div class="chip"><input type="radio" name="hairPay" id="hp2" value="審査不要！楽々分割払い"><label for="hp2">審査不要！楽々分割払い</label></div>
+                </div>
+                <p class="err">いずれか1つお選びください</p>
+              </div>
             </div>
           </div>
 
@@ -661,8 +705,9 @@ window.ANEL_CONFIG = {
     f.classList.toggle('invalid', !ok);
     return ok;
   }
+  function isShown(f){ let r = f.closest('.reveal'); while (r) { if (!r.classList.contains('open')) return false; r = r.parentElement.closest('.reveal'); } return true; }
   function validateStep(i){
-    const fields = [...panels[i].querySelectorAll('.field[data-req]')];
+    const fields = [...panels[i].querySelectorAll('.field[data-req]')].filter(isShown);
     let first = null;
     fields.forEach(f=>{ if(!validateField(f) && !first) first = f; });
     if(i===2){
@@ -710,7 +755,7 @@ window.ANEL_CONFIG = {
   }));
 
   function updateMeter(){
-    const all = [...form.querySelectorAll('.field[data-req]')];
+    const all = [...form.querySelectorAll('.field[data-req]')].filter(isShown);
     const done = all.filter(isFilled).length + (document.getElementById('agree').checked?1:0);
     document.getElementById('reqText').textContent = '必須項目 '+done+' / '+(all.length+1);
   }
@@ -732,6 +777,9 @@ window.ANEL_CONFIG = {
     const slim = sub(has('痩身'), 'slimArea', 'slimOther');
     const facial = sub(has('フェイシャル'), 'facialArea', 'facialOther');
     const hairExp = has('脱毛') ? join(checked('hairExp').join('、'), val('hairExpArea') && !checked('hairExp').includes('経験なし') ? '経験のある箇所：'+val('hairExpArea') : '') : '';
+    const hairWorry = has('脱毛') ? one('hairWorry') + (one('hairWorry')==='脱毛完了してメンテナンス希望' && checked('hairMaintAgree').length ? '（9,800円プランのご案内に承諾済み）' : '') : '';
+    const hairType = has('脱毛') ? one('hairType') : '';
+    const hairPay = has('脱毛') ? one('hairPay') : '';
     const slimExp = has('痩身') ? checked('slimExp').join('、') : '';
     const facialExp = has('フェイシャル') ? other('facialExp','facialExpOther') : '';
     const allergy = one('allergy')==='あり' ? join('あり：'+(checked('allergyType').join('、')||'種類未選択'), val('allergyDetail')) : one('allergy');
@@ -744,7 +792,8 @@ window.ANEL_CONFIG = {
         ['お名前',val('name')],['フリガナ',val('kana')],['性別',one('gender')],['年齢',val('age') ? val('age').replace(/[０-９]/g, d=>String.fromCharCode(d.charCodeAt(0)-0xFEE0))+'歳' : ''],['お電話番号',val('tel')],
         ['ご職業',job]]},
       {t:'今回のご予約内容', step:1, rows:[
-        ['ご利用クーポン',coupon],['脱毛｜気になる箇所',hair],['脱毛｜ご経験',hairExp],['痩身｜気になる箇所',slim],['痩身｜ご経験',slimExp],
+        ['ご利用クーポン',coupon],['脱毛｜お悩み',hairWorry],['脱毛｜気になる箇所',hair],['脱毛｜毛質',hairType],['脱毛｜ご経験',hairExp],['脱毛｜お支払方法',hairPay],
+        ['痩身｜気になる箇所',slim],['痩身｜ご経験',slimExp],
         ['フェイシャル｜お悩み',facial],['フェイシャル｜経験のある施術',facialExp],['ご要望',val('request')]]},
       {t:'健康状態・お肌の状態', step:2, rows:[
         ['本日の体調',cond],['アレルギー',allergy],['服用中のお薬',med],['ステロイド等',ster],
@@ -826,6 +875,11 @@ window.ANEL_CONFIG = {
   }
 
   async function sendToServer(rows){
+    if (window.google && google.script && google.script.run) {   // Apps Script で直接開いた場合
+      return new Promise((resolve, reject)=>{
+        google.script.run.withSuccessHandler(r=>resolve(r && r.receipt)).withFailureHandler(reject).submit(rows, storeKey);
+      });
+    }
     const res = await fetch(CFG.gasUrl, {
       method:'POST',
       headers:{'Content-Type':'text/plain;charset=utf-8'},
