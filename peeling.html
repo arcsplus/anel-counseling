@@ -276,11 +276,7 @@ footer{text-align:center;margin-top:46px;font-family:var(--serif-en);font-size:1
         <div class="age-box" style="flex:none;max-width:160px"><input type="text" id="age" name="age" inputmode="numeric" maxlength="3" placeholder="例）35"><span>歳</span></div>
         <p class="err">年齢を数字でご入力ください</p>
       </div>
-      <div class="field basic" data-req data-tel>
-        <label class="label" for="tel">お電話番号 <span class="badge req">必須</span></label>
-        <input type="tel" id="tel" name="tel" placeholder="例）090-1234-5678" autocomplete="tel" inputmode="tel">
-        <p class="err">正しいお電話番号をご入力ください</p>
-      </div>
+
     </div>
 
     <div class="card qcard" data-q="q1" data-short="お肌のお悩み">
@@ -481,7 +477,7 @@ window.PEELING_CONFIG = {
 
   // ---- 回答の整理とカード ----
   function answers(){
-    const list = [['お名前', val('name')], ['性別', checked('gender')[0] || ''], ['年齢', z2h(val('age')) + '歳'], ['お電話番号', z2h(val('tel'))]];
+    const list = [['お名前', val('name')], ['性別', checked('gender')[0] || ''], ['年齢', z2h(val('age')) + '歳']];
     document.querySelectorAll('.qcard[data-q]').forEach((c,i)=>{
       const k = c.dataset.q;
       let v = checked(k).map(x => (k==='q1' && x==='その他' && val('q1OtherText')) ? 'その他（'+val('q1OtherText')+'）' : x);
@@ -494,13 +490,13 @@ window.PEELING_CONFIG = {
     const all = answers();
     const body = [
       {type:'text', text:'基本情報', size:'xs', weight:'bold', color:C.gold},
-      ...all.slice(1,4).map(([k,v])=>({type:'box', layout:'horizontal', margin:'xs', contents:[
+      ...all.slice(1,3).map(([k,v])=>({type:'box', layout:'horizontal', margin:'xs', contents:[
         {type:'text', text:k, size:'xs', color:C.soft, flex:2},
         {type:'text', text:String(v), size:'xs', color:C.ink, flex:4, wrap:true}
       ]})),
       {type:'separator', margin:'lg', color:C.line}
     ];
-    all.slice(4).forEach(([k, v], i)=>{
+    all.slice(3).forEach(([k, v], i)=>{
       body.push({type:'text', text:k, size:'xs', weight:'bold', color:C.gold, margin:'lg', wrap:true});
       v.forEach(x=> body.push({type:'text', text:'・' + String(x).slice(0,300), size:'xs', color:C.ink, wrap:true, margin:'xs'}));
     });
